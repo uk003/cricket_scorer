@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492399932994",
+    "project_id": "the-cricket-score-board",
+    "storage_bucket": "the-cricket-score-board.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492399932994:android:b37e7ede6bdf9a5bf99fdb",
+        "android_client_info": {
+          "package_name": "com.ukapps.cricket_scorer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmBIw-B9ZsVtmjeBC_jTFClnQ72WTxdSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
